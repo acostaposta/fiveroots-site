@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FiveRoots Consulting – Where ideas take root</title>
+<meta name="description" content="FiveRoots Consulting makes public funding easy to reach and backs projects whose funds stay in their territory. Website under construction.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #2f6f9f; --green: #3b8a5a; --gold: #f2c14e; --gold-ink: #a77a10;
+    --ink: #1d3446; --muted: #44586a; --line: #dfe6e4; --soft: #f6f9f7;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: #fff; color: var(--ink); font: 400 17px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
+  .strip { display: flex; height: 8px; }
+  .strip span { flex: 1; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: "Roboto Slab", Georgia, serif; font-weight: 700; color: var(--blue); line-height: 1.2; margin: 0; }
+  header.hero { text-align: center; padding: 56px 0 40px; }
+  .hero img { width: min(420px, 82vw); height: auto; }
+  .badge { display: inline-flex; align-items: center; gap: 8px; margin: 22px 0 8px; padding: 8px 18px; border-radius: 999px; background: #fbefc9; color: #7a5a0c; font-weight: 600; font-size: 15px; }
+  .badge::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--gold-ink); }
+  .tagline { font-family: "Roboto Slab", Georgia, serif; font-weight: 600; font-size: clamp(26px, 4vw, 40px); color: var(--ink); margin: 18px 0 10px; }
+  .lead { max-width: 720px; margin: 0 auto; color: var(--muted); font-size: 18px; }
+  section { padding: 44px 0; }
+  .soft { background: var(--soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .mv { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 26px 28px; }
+  .card h2 { font-size: 22px; margin-bottom: 8px; }
+  .card p { margin: 0; color: var(--muted); }
+  .card.m { border-top: 6px solid var(--blue); }
+  .card.v { border-top: 6px solid var(--green); }
+  .sec-title { font-size: clamp(26px, 3.4vw, 34px); margin-bottom: 6px; }
+  .sec-sub { color: var(--muted); margin: 0 0 24px; }
+  ol.manifesto { list-style: none; counter-reset: m; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  ol.manifesto li { counter-increment: m; position: relative; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px 22px 72px; }
+  ol.manifesto li::before { content: counter(m); position: absolute; left: 22px; top: 20px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font: 700 16px/1 "Roboto Slab", Georgia, serif; color: #fff; background: var(--c, var(--blue)); }
+  ol.manifesto h3 { font-size: 19px; margin-bottom: 6px; color: var(--ink); }
+  ol.manifesto p { margin: 0; color: var(--muted); font-size: 16px; }
+  .higrant { display: flex; align-items: center; gap: 28px; background: linear-gradient(135deg, #2f6f9f, #3b8a5a); color: #fff; border-radius: 20px; padding: 30px 34px; }
+  .higrant svg { width: 96px; height: 96px; flex: none; border-radius: 22px; box-shadow: 0 0 0 3px rgba(255,255,255,.5); }
+  .higrant h2 { color: #fff; font-size: 26px; margin-bottom: 6px; }
+  .higrant p { margin: 0 0 14px; color: #eaf3ee; }
+  .btn { display: inline-block; padding: 11px 22px; border-radius: 999px; background: var(--gold); color: var(--ink); font-weight: 600; text-decoration: none; }
+  .btn:hover { background: #f6cf6d; }
+  footer { padding: 30px 0 40px; text-align: center; color: var(--muted); font-size: 15px; }
+  footer a { color: var(--blue); }
+  @media (max-width: 760px) {
+    .mv, ol.manifesto { grid-template-columns: 1fr; }
+    .higrant { flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+<div class="strip" aria-hidden="true"><span style="background:#f2c14e"></span><span style="background:#3b8a5a"></span><span style="background:#a77a10"></span><span style="background:#2f6f9f"></span><span style="background:#f2c14e"></span><span style="background:#3b8a5a"></span><span style="background:#a77a10"></span><span style="background:#2f6f9f"></span></div>
+
+<header class="hero wrap">
+  <img src="logo.png" width="580" height="272" alt="FiveRoots Consulting">
+  <div><span class="badge">Website under construction</span></div>
+  <p class="tagline">Where ideas take root.</p>
+  <p class="lead">We make public funding easy to reach, and back projects whose funds stay in their territory.</p>
+</header>
+
+<section class="soft">
+  <div class="wrap mv">
+    <div class="card m"><h2>Mission</h2><p>We make public funding easy to reach for people and organisations who usually find it too complex, too distant or too costly. We back projects that grow their own territory, so the funds stay there as local jobs, partners and skills. We also learn from every project and share that knowledge back.</p></div>
+    <div class="card v"><h2>Vision</h2><p>A Europe that grows from its territories, where public funding takes root locally and keeps working there, project after project.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec-title">The Roots Manifesto</h2>
+    <p class="sec-sub">Eight commitments that guide our work.</p>
+    <ol class="manifesto">
+      <li style="--c:#2f6f9f"><h3>A Europe of territories</h3><p>We believe in a more integrated Europe that is plural, multicultural and rooted in its territories. Its diversity has always created Europe's wealth, and it is still its strength and what makes it unique.</p></li>
+      <li style="--c:#3b8a5a"><h3>A fair chance for good ideas</h3><p>We assess every idea on its merits: how strong it is, what it can do for its territory and how ready it is. We help small, remote and new organisations compete on equal terms, with solid projects that make good use of public money.</p></li>
+      <li style="--c:#a77a10"><h3>Open, honest and clear</h3><p>We share our assessment in plain words, and our tool, HiGrant, stays free. When an idea is not ready, or an opportunity does not fit it, we say so and explain why.</p></li>
+      <li style="--c:#2f6f9f"><h3>The territory comes first</h3><p>We judge a project by what it leaves behind, not by how much funding it wins. We back projects that create local jobs, use local partners and suppliers, and build local skills, so the funds stay where they land. Our Allies are experts from the territory, who know its people and institutions.</p></li>
+      <li style="--c:#3b8a5a"><h3>One method, one standard</h3><p>A client gets the same quality wherever they are, because every Ally works to the same method.</p></li>
+      <li style="--c:#a77a10"><h3>Until the end of the project</h3><p>Our work does not stop when the money arrives. We support delivery, because only delivered projects make an ecosystem stable.</p></li>
+      <li style="--c:#2f6f9f"><h3>We learn and give back</h3><p>Every project teaches us something. We measure what stays local, share it with territories and Allies, and improve our method with it.</p></li>
+      <li style="--c:#3b8a5a"><h3>Resilient ecosystems</h3><p>We believe in a resilient, circular and decarbonised economy, local culture and education. We give priority to projects that move their territory in that direction.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="higrant">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6f9f"/><stop offset="1" stop-color="#3b8a5a"/></linearGradient></defs><rect width="100" height="100" rx="22" fill="url(#hg)"/><g fill="none" stroke-linecap="round"><path d="M33.6 32.3V67.7M66.4 48.4V67.7" stroke="#fff" stroke-width="11.8"/><path d="M33.6 55.6H66.4" stroke="#fff" stroke-width="11.1"/><path d="M73.8 26.7A6.95 6.95 0 1 0 73.8 36.1" stroke="#f2c14e" stroke-width="2.85"/><path d="M58.7 30H71.1M58.7 32.8H71.1" stroke="#f2c14e" stroke-width="2.3"/></g></svg>
+      <div>
+        <h2>Our free tool: HiGrant</h2>
+        <p>Find the EU and national funding that fits your project in 15 minutes, free for every organisation. HiGrant is powered by FiveRoots.</p>
+        <a class="btn" href="https://www.higrant.eu" rel="noopener">Go to higrant.eu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p>FiveRoots Consulting · <a href="mailto:andrea.costa@fiveroots.eu">andrea.costa@fiveroots.eu</a> · <a href="https://www.higrant.eu" rel="noopener">www.higrant.eu</a></p>
+</footer>
+</body>
+</html>
