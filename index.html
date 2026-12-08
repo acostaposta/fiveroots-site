@@ -59,6 +59,8 @@
   .pillars h3 { font-size: 18px; margin-bottom: 6px; color: var(--ink); }
   .pillars p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
   .closing { margin: 22px 0 0; text-align: center; font: 600 clamp(18px, 2.2vw, 22px)/1.4 "Roboto Slab", Georgia, serif; color: var(--blue); }
+  /* lead on one line on desktop, wraps normally on phones (8 Dec 2026) */
+  @media (min-width: 960px) { .lead { max-width: none; white-space: nowrap; } }
   @media (max-width: 980px) { .pillars { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 560px) { .pillars { grid-template-columns: 1fr; } }
   @media (max-width: 760px) {
